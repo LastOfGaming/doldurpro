@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "doldur",
+  "version": "${version}",
+  "name": "Alan Doldurucu",
+  "description": "Seçilen alanı kaynaklardan (sandık, shulker) aldığı tek tür blokla kat kat doldurur.",
+  "authors": [
+    "doldur"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "tr.doldur.Doldur"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.6",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
